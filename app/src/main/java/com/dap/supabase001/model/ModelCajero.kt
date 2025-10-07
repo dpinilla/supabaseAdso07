@@ -8,5 +8,5 @@ data class ModelCajero(
     val cajnombre: String? = null,
     val cajapellido: String? = null,
     val cajcaja: Int? = null,
-    val cajimagen: String? = null
+    var cajimagen: String? = null
 )

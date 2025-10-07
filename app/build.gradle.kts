@@ -55,9 +55,19 @@ dependencies {
     implementation(platform("io.github.jan-tennert.supabase:bom:3.2.3"))
     implementation("io.github.jan-tennert.supabase:postgrest-kt:3.2.3")
     implementation("io.ktor:ktor-client-android:3.2.3")
+    //Storage
+    implementation("io.github.jan-tennert.supabase:storage-kt:3.2.4")
 
     /*
      Fragment
      */
     implementation("androidx.fragment:fragment-ktx:1.8.3")
+
+    /* PICASSO:
+         * https://keepcoding.io/blog/que-son-corrutinas-en-kotlin/
+         * github:
+         * https://github.com/square/picasso
+         * */
+    implementation ("com.squareup.picasso:picasso:2.8")
+
 }
