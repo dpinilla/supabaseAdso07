@@ -25,12 +25,19 @@
         android:text="@string/cajaCajero"
         android:textSize="16sp"
         android:padding="5dp"/>
-    <TextView
+    <!--<TextView
         android:id="@+id/tvImagen"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/imagenCajero"
         android:textSize="16sp"
+        android:padding="5dp"/>-->
+    <ImageView
+        android:id="@+id/tvImagen"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:text="@string/imagenCajero"
+        android:layout_gravity="center"
         android:padding="5dp"/>
 
 </LinearLayout>

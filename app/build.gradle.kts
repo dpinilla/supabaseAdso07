@@ -60,4 +60,11 @@ dependencies {
      Fragment
      */
     implementation("androidx.fragment:fragment-ktx:1.8.3")
+
+    /* PICASSO:
+         * https://keepcoding.io/blog/que-son-corrutinas-en-kotlin/
+         * github:
+         * https://github.com/square/picasso
+         * */
+    implementation ("com.squareup.picasso:picasso:2.8")
 }

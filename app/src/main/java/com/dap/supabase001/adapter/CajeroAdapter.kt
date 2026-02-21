@@ -7,6 +7,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.dap.supabase001.R
 import com.dap.supabase001.databinding.ActivityItemMainBinding
 import com.dap.supabase001.model.ModelCajero
+import com.squareup.picasso.Picasso
 
 class CajeroAdapter (var dataSet: MutableList<ModelCajero>) :
     RecyclerView.Adapter<CajeroAdapter.ViewHolderCajero>() {
@@ -16,7 +17,11 @@ class CajeroAdapter (var dataSet: MutableList<ModelCajero>) :
             binding.tvNombre.text = cajero.cajnombre
             binding.tvApellido.text = cajero.cajapellido
             binding.tvCaja.text = cajero.cajcaja.toString()
-            binding.tvImagen.text = cajero.cajimagen
+            /*binding.tvImagen.text = cajero.cajimagen*/
+            Picasso.get()
+                .load(cajero.cajimagen)
+                .into(binding.tvImagen)
+
         }
     }
 
